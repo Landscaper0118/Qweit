@@ -171,8 +171,8 @@ def question():
                 has_active_question=True
             )
 
-        category = request.form.get("category")
-        text = request.form.get("text")
+        category = request.form.get("question_category")
+        text = request.form.get("question_text")
 
         if not category or not text:
             return render_template("question.html", error="質問事項と質問内容を入力してください。")
