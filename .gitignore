@@ -1,0 +1,12 @@
+@"
+Lib/
+Scripts
+Include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+.env
+instance/
+*.db
+*.sqlite3
+"@ | Out-File -Encoding UTF8 .gitignore
